@@ -61,7 +61,7 @@
       "id": "007",
       "name": "EDSON",
       "password": "andrade002",
-      "active": false,
+      "active": true,
       "expires": "2027-12-31"
     },
     {
