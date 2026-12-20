@@ -40,7 +40,7 @@
       "id": "004",
       "name": "FRANCISCO MANOEL",
       "password": "manoel004",
-      "active": false,
+      "active": true,
       "expires": "2027-12-31"
     },
     {
@@ -54,7 +54,7 @@
       "id": "006",
       "name": "GABRIEL",
       "password": "286744",
-      "active": false,
+      "active": true,
       "expires": "2027-12-31"
     },
     {
