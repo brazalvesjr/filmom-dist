@@ -47,7 +47,7 @@
       "id": "005",
       "name": "VALENTIM SOAREZ",
       "password": "834590",
-      "active": false,
+      "active": true,
       "expires": "2027-12-31"
     },
     {
